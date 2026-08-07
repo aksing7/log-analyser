@@ -1,0 +1,3 @@
+timestamp,level,message
+2024-09-01 09:00:00,INFO,This file has a .csv extension - not .log/.docx/.txt.
+2024-09-01 09:00:05,ERROR,It should be rejected by the uploader with a format error.

@@ -1,0 +1,20 @@
+2024-09-01 09:00:00 INFO Application startup complete
+2024-09-01 09:00:05 INFO Scheduled backup started for volume /data
+2024-09-01 09:01:00 ERROR Database connection pool exhausted on node db-01
+2024-09-01 09:01:30 ERROR Database connection pool exhausted on node db-02
+2024-09-01 09:02:00 WARNING Cache eviction storm detected in region cache-1
+2024-09-01 09:02:15 ERROR Database connection pool exhausted on node db-03
+2024-09-01 09:03:00 WARNING Slow query detected (duration 2500 ms) on table orders
+2024-09-01 09:03:30 ERROR Database connection pool exhausted on node db-01
+2024-09-01 09:04:00 WARNING Cache eviction storm detected in region cache-2
+2024-09-01 09:04:30 WARNING Slow query detected (duration 3100 ms) on table orders
+2024-09-01 09:05:00 ERROR Database connection pool exhausted on node db-02
+2024-09-01 09:05:30 WARNING Cache eviction storm detected in region cache-1
+2024-09-01 09:06:00 WARNING Slow query detected (duration 2200 ms) on table orders
+2024-09-01 09:06:30 ERROR Database connection pool exhausted on node db-03
+2024-09-01 09:07:00 WARNING Cache eviction storm detected in region cache-3
+2024-09-01 09:07:30 ERROR Database connection pool exhausted on node db-01
+2024-09-01 09:08:00 INFO Scheduled backup completed for volume /data
+2024-09-01 09:08:30 ERROR Database connection pool exhausted on node db-02
+2024-09-01 09:09:00 CRITICAL Payment service unreachable - checkout disabled
+2024-09-01 09:09:30 CRITICAL Payment service unreachable - checkout disabled

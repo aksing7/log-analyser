@@ -1,0 +1,24 @@
+2024-06-01 08:00:01 INFO Application startup complete
+2024-06-01 08:00:15 INFO User user_1042 logged in
+2024-06-01 08:01:02 ERROR Connection refused to host 10.0.0.5 port 5432
+2024-06-01 08:01:10 ERROR Connection refused to host 10.0.0.9 port 5432
+2024-06-01 08:02:00 WARNING Disk usage at 91% on /var/log
+2024-06-01 08:02:45 ERROR Connection refused to host 10.0.0.2 port 5432
+2024-06-01 08:03:00 INFO User user_1077 logged in
+2024-06-01 08:03:30 ERROR Connection refused to host 10.0.0.7 port 5432
+2024-06-01 08:04:00 ERROR NullPointerException at com.abc.orders.OrderService.process(OrderService.java:142)
+2024-06-01 08:04:20 ERROR NullPointerException at com.abc.orders.OrderService.process(OrderService.java:142)
+2024-06-01 08:05:00 WARNING Disk usage at 93% on /var/log
+2024-06-01 08:05:15 ERROR Connection refused to host 10.0.0.3 port 5432
+2024-06-01 08:06:00 ERROR NullPointerException at com.abc.orders.OrderService.process(OrderService.java:142)
+2024-06-01 08:06:30 CRITICAL Site is down - health check failed for web-app-01
+2024-06-01 08:06:45 CRITICAL Site is down - health check failed for web-app-02
+2024-06-01 08:07:00 INFO Retrying database connection
+2024-06-01 08:07:20 ERROR Connection refused to host 10.0.0.4 port 5432
+2024-06-01 08:08:00 WARNING Disk usage at 95% on /var/log
+2024-06-01 08:08:30 ERROR Payment gateway timeout after 30000 ms
+2024-06-01 08:09:00 ERROR Payment gateway timeout after 30000 ms
+2024-06-01 08:09:30 ERROR Payment gateway timeout after 30000 ms
+2024-06-01 08:10:00 INFO User user_1090 logged out
+2024-06-01 08:10:45 ERROR Connection refused to host 10.0.0.6 port 5432
+2024-06-01 08:11:00 CRITICAL Site is down - health check failed for web-app-01
